@@ -1,0 +1,3 @@
+[submodule "microservices/shop-ordering"]
+	path = microservices/shop-ordering
+	url = https://github.com/israelnp/shop-ordering.git
